@@ -1,0 +1,30 @@
+PASS v1.1 首次启动种子数据加载 2026
+PASS 管理说明含PDF与升级保留提示 按年份导入榜单和报告（榜单支持 XLSX / PDF）。已上传数据保存在本机，升级程序不会清除。播放时按 Ctrl + Shift + M 返回此页。
+PASS 添加2015年份 
+PASS 榜单分类上传PDF成功 已导入，尚未保存
+PASS 管理页显示PDF状态 2015 移除 | 2018中国民营企业500强榜单.pdfPDF替换删除 | ＋ XLSX/PDF | ＋ XLSX/PDF | ＋ PDF
+PASS 榜单分类上传XLSX仍可用 已导入，尚未保存
+PASS XLSX显示行数 2015 移除 | 2018中国民营企业500强榜单.pdfPDF替换删除 | 2026榜单.xlsx500 行替换删除 | ＋ XLSX/PDF | ＋ PDF
+PASS 榜单分类上传XLS可用 已导入，尚未保存
+PASS 分析报告上传PDF仍可用 已导入，尚未保存
+PASS 2015行四项齐全 2015 移除 | 2018中国民营企业500强榜单.pdfPDF替换删除 | 2026榜单.xlsx500 行替换删除 | 2023榜单.xls500 行替换删除 | 2026报告.pdfPDF替换删除
+PASS 榜单PDF在播放页渲染 {"out":"1 / 48","canvas":true,"canvasW":1704,"report":true,"scaleHidden":false,"title":""}
+PASS PDF缩放按钮可用 1704 -> 2726
+PASS PDF翻页可用 2 / 48
+PASS 2015制造业表格视图正常 2015年中国制造业民营企业500强榜单
+PASS 切回PDF正常 
+PASS 刷新后2015数据保留 2015,2023,2024,2025,2026
+PASS 刷新后2015榜单PDF可直接打开 
+PASS 刷新后管理页数据保留 2015 移除 | 2018中国民营企业500强榜单.pdfPDF替换删除 | 2026榜单.xlsx500 行替换删除 | 2023榜单.xls500 行替换删除 | 2026报告.pdfPDF替换删除
+PASS 种子revision标记保持不变 true
+PASS v1.1页面无JS异常 
+PASS v1.0上传表格成功 已导入，尚未保存
+PASS v1.0上传报告PDF成功 已导入，尚未保存
+PASS 升级后2014已上传数据保留 2014,2023,2024,2025,2026
+PASS 升级后管理页显示原文件 2014 移除 | v10已上传榜单.xlsx500 行替换删除 | ＋ XLSX/PDF | ＋ XLSX/PDF | v10已上传报告.pdfPDF替换删除
+PASS 升级后可继续添加PDF榜单 已导入，尚未保存
+PASS 升级后全部类别可用且持久化 [false,false,false,false]
+PASS 升级后revision标记不变 true
+PASS 升级测试无JS异常 
+
+SUMMARY total=28 pass=28 fail=0
